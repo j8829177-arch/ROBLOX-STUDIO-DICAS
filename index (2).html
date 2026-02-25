@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicas de Roblox Studio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0f0f, #1a1a1a, #111);
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        header h1 {
+            font-size: 44px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            color: #b3b3b3;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: black;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            border: 2px solid #333;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #222;
+            transform: scale(1.05);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.6);
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #b3b3b3;
+            line-height: 1.5;
+        }
+
+        section {
+            margin-top: 70px;
+        }
+
+        ul {
+            margin-top: 10px;
+            padding-left: 18px;
+            color: #b3b3b3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 80px;
+            border-top: 1px solid #333;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🔥 Dicas de Roblox Studio</h1>
+    <p>Aprenda a criar jogos incríveis no Roblox Studio com ideias, sistemas e estratégias.</p>
+    
+    <a href="#dicas" class="btn">Começar Agora</a>
+    
+    <!-- Botão Download do App -->
+    <div style="margin-top:25px;">
+        <a href="app-dicas-roblox.apk" download class="btn" style="background:#1e90ff; border-color:#1e90ff;">
+            📲 Baixar App Oficial
+        </a>
+        <p style="margin-top:10px; color:#888; font-size:14px;">
+            Versão Android • Leve • Atualizada 2026
+        </p>
+    </div>
+</header>
+
+<div class="container">
+
+    <section id="dicas">
+        <h1>📚 Dicas Avançadas</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>💻 Aprenda Script de Verdade</h2>
+                <p>Não copie scripts sem entender. Aprenda:</p>
+                <ul>
+                    <li>Variáveis</li>
+                    <li>Funções</li>
+                    <li>Eventos (.Touched, .Changed)</li>
+                    <li>RemoteEvents</li>
+                    <li>Sistemas com ModuleScript</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>🎨 UI Profissional</h2>
+                <p>Para deixar sua UI bonita:</p>
+                <ul>
+                    <li>Use UICorner</li>
+                    <li>Use UIStroke</li>
+                    <li>Use sombras (ImageLabel)</li>
+                    <li>Evite cores muito fortes</li>
+                    <li>Use animações com TweenService</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>⚙️ Organização do Projeto</h2>
+                <p>Estruture seu jogo assim:</p>
+                <ul>
+                    <li>ReplicatedStorage → Remotes</li>
+                    <li>ServerScriptService → Scripts principais</li>
+                    <li>StarterGui → Interfaces</li>
+                    <li>Workspace organizado por pastas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h1>🚀 Ideias de Jogos Detalhadas</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>🌋 Simulador de Mineração</h2>
+                <p>Sistemas que você pode adicionar:</p>
+                <ul>
+                    <li>Minérios raros com chance baixa</li>
+                    <li>Sistema de mochila</li>
+                    <li>Loja para vender itens</li>
+                    <li>Ilhas desbloqueáveis</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>⚔️ Arena PvP</h2>
+                <p>Deixe o PvP interessante com:</p>
+                <ul>
+                    <li>Dash</li>
+                    <li>Habilidades especiais</li>
+                    <li>Sistema de ranking</li>
+                    <li>Efeitos visuais nos golpes</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>🏗️ Tycoon Moderno</h2>
+                <p>Diferencie seu tycoon:</p>
+                <ul>
+                    <li>Upgrades automáticos</li>
+                    <li>Sistema de rebirth</li>
+                    <li>Eventos especiais</li>
+                    <li>Área PvP opcional</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>🧟 Jogo de Terror</h2>
+                <p>Para criar tensão:</p>
+                <ul>
+                    <li>Luzes piscando</li>
+                    <li>Sons ambiente</li>
+                    <li>Monstro com IA simples</li>
+                    <li>Jumpscare com cooldown</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h1>💰 Como Fazer Seu Jogo Crescer</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>📈 Retenção</h2>
+                <ul>
+                    <li>Recompensa diária</li>
+                    <li>Missões</li>
+                    <li>Sistema de nível</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>💎 Monetização</h2>
+                <ul>
+                    <li>Gamepasses úteis</li>
+                    <li>Produtos de desenvolvedor</li>
+                    <li>Itens cosméticos</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>🔥 Atualizações</h2>
+                <ul>
+                    <li>Eventos semanais</li>
+                    <li>Novas áreas</li>
+                    <li>Novos sistemas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Dicas Roblox Studio - Evolua seu jogo para nível profissional 🚀</p>
+</footer>
+
+</body>
+</html>
